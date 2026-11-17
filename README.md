@@ -4,6 +4,8 @@ A support desk for an online course provider. An AI agent answers the questions 
 
 ## Try it
 
+**Email (sending answers and receiving replies) works until 31 December 2026.** After that, the demo still creates, classifies and summarises tickets, but no emails are sent.
+
 | What | Link |
 | --- | --- |
 | **Send a support request** | https://aiticketmanagement.netlify.app/contact |
